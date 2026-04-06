@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app version="6.0" xmlns="https://jakarta.ee/xml/ns/jakartaee" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee https://jakarta.ee/xml/ns/jakartaee/web-app_6_0.xsd">
+    <servlet>
+        <servlet-name>HienThi</servlet-name>
+        <servlet-class>Controller.HienThi</servlet-class>
+    </servlet>
+    <servlet>
+        <servlet-name>Them</servlet-name>
+        <servlet-class>Controller.Them</servlet-class>
+    </servlet>
+    <servlet>
+        <servlet-name>Xoa</servlet-name>
+        <servlet-class>Controller.Xoa</servlet-class>
+    </servlet>
+    <servlet>
+        <servlet-name>Sua</servlet-name>
+        <servlet-class>Controller.Sua</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>HienThi</servlet-name>
+        <url-pattern>/HienThi</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>Them</servlet-name>
+        <url-pattern>/Them</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>Xoa</servlet-name>
+        <url-pattern>/Xoa</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>Sua</servlet-name>
+        <url-pattern>/Sua</url-pattern>
+    </servlet-mapping>
+</web-app>
