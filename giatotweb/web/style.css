@@ -1,0 +1,81 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : Oct 21, 2025, 2:47:56 PM
+    Author     : WINDOWS 11
+*/
+
+body {
+    font-family: Arial, sans-serif;
+    background: #fff;
+    margin: 0;
+}
+
+.main {
+    width: 1000px;
+    background: #ffffff;
+    border: 1px solid #ccc;
+}
+
+.banner {
+    background: #ffe680;
+    text-align: center;
+    padding: 10px;
+}
+
+.menu {
+    background: #3366cc;
+    text-align: center;
+    padding: 10px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    display: inline-block;
+}
+
+.menu a:hover {
+    background: #003366;
+}
+
+.sidebar {
+    background: #f2f2f2;
+    padding: 10px;
+}
+
+.sidebar h3 {
+    background: #ccc;
+    padding: 5px;
+    margin-top: 10px;
+}
+
+.sidebar ul {
+    list-style-type: none;
+    padding-left: 10px;
+}
+
+.sidebar a {
+    text-decoration: none;
+    color: black;
+}
+
+.content {
+    padding: 15px;
+}
+
+.product-table img {
+    border: 1px solid #ccc;
+    padding: 5px;
+    background: #fff;
+}
+
+.footer {
+    background: #ddd;
+    text-align: center;
+    padding: 10px;
+    font-size: 13px;
+}
